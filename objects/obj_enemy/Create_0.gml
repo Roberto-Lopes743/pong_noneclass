@@ -1,0 +1,1 @@
+if (global.is_multiplayer == false) vspeed = obj_bola.vspeed
